@@ -9,11 +9,12 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science student passionate about *software development, problem solving, and technology*
-- 🧠 Interested in *Artificial Intelligence, Data Structures & Algorithms, and Cybersecurity*
-- 🌱 Currently strengthening my skills in *Java, C, Python, SQL, and Web Development*
-- 💡 I enjoy understanding the logic behind solutions and writing *clean, efficient code*
-- 🚀 Continuously learning through *projects, experimentation, and hands-on practice*
+- 💻 Computer Science student passionate about *software development, problem-solving, and emerging technologies*
+- 🧠 Interested in *Data Structures & Algorithms, Artificial Intelligence, and Cybersecurity*
+- 🌱 Currently building my skills in *C, Java, Python, SQL, Front-End and Back-End Development*
+- ⚡ Exploring *React, JavaScript, databases, and backend technologies* through hands-on practice
+- 💡 Focused on developing *clean, efficient, and practical solutions*
+- 🚀 Continuously learning, building projects, and improving my programming skills.
 
 ##
 
